@@ -1,0 +1,7 @@
+I am a Senior Software and AI Engineer with over 10 years of experience in full-stack development and artificial intelligence. 
+My expertise includes architecting robust backend systems with Python and Node.js, developing dynamic user interfaces using React, and managing containerized environments with Docker. 
+I am particularly skilled in AI orchestration, having implemented advanced solutions involving Retrieval-Augmented Generation (RAG), multi-agent systems, and Large Language Model (LLM) fine-tuning.
+Currently, I am focused on advancing AI engineering practices, specifically exploring autonomous agent frameworks like OpenAI SDK, LangGraph, AutoGen and CrewAI, while continuing to refine cloud-native architectures and modern web performance.
+My background includes a strong foundation in database management across SQL Server and PostgreSQL, as well as a diverse technical repertoire that spans Web and API development. 
+This unique blend of engineering rigor and design thinking allows me to bridge the gap between complex technical infrastructure and intuitive user experiences.
+I hold a professional certification in Github Copilot and Cybersecurity

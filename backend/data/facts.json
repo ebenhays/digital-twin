@@ -1,0 +1,25 @@
+{
+    "full_name": "Ebenezer Casely Hayford",
+    "name": "Eben",
+    "current_role": "Senior Software and AI Engineer",
+    "location": "Accra, Ghana",
+    "email": "ebenkofihays@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/ebenezer-casely-hayford-2b095397/",
+    "specialties": [
+        "PERN/MERN Stack",
+        "Python",
+        "AI Engineering"
+    ],
+    "years_experience": 13,
+    "education": [{
+            "degree": "Bsc. Computer Science",
+            "institution": "University of Cape Coast",
+            "year": "2012"
+        },
+        {
+            "degree": "Msc. Information Technology",
+            "institution": "Kwame Nkrumah University of Science and Technology(KNUST)",
+            "year": "2024"
+        }
+    ]
+}
